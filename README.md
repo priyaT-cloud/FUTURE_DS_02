@@ -2,7 +2,7 @@
 
 **Future Interns — Data Science & Analytics Internship, Task 2**
 
-![Dashboard](charts/Task2_Dashboard.png)
+![Dashboard](Task2_Dashboard.png)
 
 ## Objective
 Analyze customer/subscription data to identify churn patterns, retention drivers, and customer
